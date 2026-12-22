@@ -54,3 +54,5 @@ Built entirely with Claude Code.
 ## Status
 
 Paused in December 2026 to focus on my next role.
+
+[davsimps.com](https://davsimps.com) · [LinkedIn](https://linkedin.com/in/davsimps)
