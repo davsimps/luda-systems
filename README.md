@@ -20,7 +20,7 @@ _Screenshots are from demo mode: the companies, people and AI output are all sim
 4. **Draft.** AI writes a short email from a playbook. Every draft has to pass up to 20 hard checks, like length, subject line format, one question only, and never repeating back what the company does.
 5. **Approve.** A person approves the exact version. If the text or the recipient changes after approval, the approval is voided.
 6. **Send.** One at a time or in small batches through Smartlead. Every email is checked again right before it goes out.
-7. **Learn from what comes back.** Replies, bounces and unsubscribes flow back in automatically. Opt-outs and bad addresses go on the do-not-contact lists.
+7. **Manage replies and opt-outs.** Replies, bounces and unsubscribes flow back in automatically. Opt-outs and bad addresses go on the do-not-contact lists.
 
 ![Lead Review: companies found by the hiring search, with their contacts](screenshots/lead-review.png)
 
@@ -28,10 +28,10 @@ _Screenshots are from demo mode: the companies, people and AI output are all sim
 
 ## Safety built in
 
-- **Kill switch** per client and **pause** per campaign
+- **Kill switch** per workspace and **pause** per campaign
 - **Deliverability monitor:** sends a Telegram alert if bounce or unsubscribe rates cross a threshold
-- **Bounce handling:** sorts hard and soft bounces and blocks bad addresses across all clients
-- **Multi-client:** each client gets its own workspace, target profiles, offer and sending campaign, and can never send through another client's campaign
+- **Bounce handling:** sorts hard and soft bounces and blocks bad addresses across all workspaces
+- **Separate workspaces:** each workspace has its own target profiles, offer and sending campaign, and can never send through another workspace's campaign
 
 ## On the roadmap
 
