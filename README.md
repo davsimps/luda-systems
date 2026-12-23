@@ -48,8 +48,8 @@ Built entirely with Claude Code.
 ## What I learned
 
 - **Start with sending one real email.** My first version tried to do everything. Shipping the smallest working path first, then adding to it, is what got it live.
-- **Deliverability matters more than copy.** Bounces, warm-up, plain-text mode and unsubscribe handling decide whether a great email ever lands.
-- **Guardrails make automation safe.** Hard checks, approvals locked to the exact text, and a kill switch made me comfortable letting it send real emails.
+- **Deliverability matters more than copy.** Bounces, warm-up, plain-text mode and unsubscribe handling determine whether a great email even lands.
+- **Guardrails make automation safe.** Hard checks, approvals locked to the exact text, and a kill switch made me comfortable letting it send emails to actual prospects.
 
 ## Status
 
